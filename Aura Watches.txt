@@ -1,0 +1,42 @@
+﻿1. Project Overview
+Project Name: AuraWatches Objective: To build a fully functional, premium e-commerce platform for luxury and contemporary timepieces. The system will mirror the core architecture of multi-brand retail platforms (like watchfactory.in) but will feature a custom brand identity, a sophisticated light-themed UI, and a comprehensive backend Administrative Panel for complete content and inventory control.
+2. Design & Brand Identity
+* Color Theme: A premium, minimalist light theme.
+   * Primary Background: Pearl White (#FAFAFA) and Pure White (#FFFFFF) to ensure product images stand out.
+   * Text/Typography: Charcoal Gray (#212529) for high legibility.
+   * Accent/Action Colors: Soft Gold (#D4AF37) or Slate Blue (#708090) for primary buttons (e.g., "Add to Cart", "Login") and hover states.
+* Typography: Modern, elegant sans-serif fonts (e.g., Playfair Display for headers, Inter or Lato for body text).
+* UI/UX: Responsive, grid-based layout. "Zero dead clicks"—every button must have a hover state and trigger its intended function.
+3. Core Functional Requirements
+3.1 Customer-Facing Interface (Frontend)
+* Dynamic Homepage:
+   * Hero section with sliding banners (managed by Admin).
+   * Categorized product carousels ("Trending," "Premium Brands," "New Arrivals").
+* Product Listing Page (PLP):
+   * Advanced filtering system: Filter by Brand, Price, Gender, Movement (Quartz/Automatic), and Strap Material.
+   * Sorting options (Price: Low to High, Newest First).
+* Product Detail Page (PDP):
+   * High-resolution image gallery with zoom functionality.
+   * Detailed specifications (Case material, water resistance, warranty).
+   * "Add to Cart" and "Buy Now" functionalities.
+* Authentication & User Account:
+   * Secure Login/Signup page (Email/Password & Google OAuth).
+   * User dashboard to track order status, view order history, and manage saved addresses.
+* Checkout & Cart:
+   * Persistent shopping cart.
+   * Integration with a secure mock or live payment gateway (e.g., Razorpay/Stripe).
+3.2 Administrative Panel (Backend)
+The Admin Panel is the control center for the website, accessible only to users with the 'Admin' role.
+* Dashboard: High-level metrics (Total Sales, Total Orders, Active Users, Low Stock Alerts).
+* Banner Management: Upload, replace, and delete promotional hero banners for the homepage.
+* Catalog Management (CRUD):
+   * Upload Products: Add new watches with titles, descriptions, pricing, SKUs, and stock quantities.
+   * Edit/Delete: Update existing inventory, apply discounts, or remove discontinued items.
+   * Image Upload: Secure upload handling for product images (e.g., storing via AWS S3 or Cloudinary).
+* Order Management: View incoming orders, update shipping statuses (Processing -> Shipped -> Delivered).
+* Site Settings: Update global details like contact information, "About Us" text, and footer links directly from the UI.
+4. Technical Architecture
+* Frontend: React.js or Next.js (for fast rendering and SEO). Tailwind CSS for styling.
+* Backend: Node.js with Express (or Django/Python) to build secure RESTful APIs.
+* Database: MongoDB or PostgreSQL to store user profiles, product catalogs, and transactional data.
+* Authentication: JWT (JSON Web Tokens) for secure session management and role-based access control (Admin vs. Customer).
