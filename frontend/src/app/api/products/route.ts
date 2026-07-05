@@ -72,7 +72,7 @@ export async function GET(req: NextRequest) {
 
     // Apply gender filter client-side (stored inside specifications JSON)
     const filteredProducts = gender
-      ? products.filter((p) => p.specifications?.gender === gender)
+      ? products.filter((p: any) => p.specifications?.gender === gender)
       : products;
 
     return NextResponse.json(filteredProducts);
